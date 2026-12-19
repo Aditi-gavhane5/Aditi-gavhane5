@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Aditi-gavhane5&style=for-the-badge&color=477A50&label=PROFILE+VISITORS"/>
+
 
 </div>
 
@@ -63,7 +63,7 @@ class Aditi:
 
 ## ✦ MY TECH UNIVERSE ✦
 
-*My tools. My playground. My experiments.*
+
 
 <br/>
 
@@ -87,7 +87,7 @@ class Aditi:
 
 ### Less talking. More building.
 
-*Every project starts with a question. Every solution starts with curiosity.*
+
 
 </div>
 
